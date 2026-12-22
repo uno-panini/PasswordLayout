@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ru"><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; form-action 'none'">
+<title>PasswordLayout · Проверка раскладки</title>
+<style>
+body { margin: 30px auto; max-width: 555px; font: 17px Bahnschrift, sans-serif; color: #273745; }
+h1 { font-weight: 500; font-size: 24px; }
+label { display: grid; grid-template-columns: 220px 1fr; align-items: center; margin: 18px 0; }
+input { font: inherit; color: inherit; border: 1px solid #87939f; border-radius: 5px; padding: 8px; }
+input:focus { outline: 3px solid #3b708e; outline-offset: 2px; }
+label:focus-within { font-weight: 600; }
+button { font: inherit; background: white; color: #204766; padding: 9px 16px; border: 1px solid #517591; border-radius: 5px; }
+output { margin-left: 18px; font-variant-numeric: tabular-nums; }
+</style>
+<h1>Проверка раскладки</h1>
+<label>Обычный текст <input type="text" autocomplete="off" autofocus></label>
+<label>Пароль <input type="password" autocomplete="off"></label>
+<label>Второе поле пароля <input type="password" autocomplete="off"></label>
+<label>Обычный текст внизу <input type="text" autocomplete="off"></label>
+<button type="button">Проверить переходы</button><output></output>
+<script>
+const input = document.querySelectorAll('input'), statusLine = document.querySelector('output');
+document.querySelector('button').onclick = async function () {
+  if(this.disabled) return;
+  this.disabled = true;
+  const sequence = [0,1,2,3,2,3,0,1,0];
+  for(let n=0; n<sequence.length; n++) {
+    if (!document.hasFocus()) break;
+    input[sequence[n]].focus();
+    statusLine.textContent = (n+1)+' / '+sequence.length;
+    await new Promise(resolve=>setTimeout(resolve,650));
+  }
+  this.disabled = false;
+};
+</script>
+</html>
