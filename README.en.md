@@ -10,10 +10,10 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/uno-panini/PasswordLayout/releases/latest/download/PasswordLayout.exe"><img src="docs/download-en.svg" alt="Download EXE for Windows x64" height="32"></a>
-  <a href="https://github.com/uno-panini/PasswordLayout/releases/tag/v1.0.0"><img src="docs/version.svg" alt="v1.0.0" height="32"></a>
-  <a href="LICENSE"><img src="docs/license.svg" alt="MIT" height="32"></a>
-  <a href="README.md"><img src="docs/ru.svg" alt="Русский" height="32"></a>
+  <a href="https://github.com/uno-panini/PasswordLayout/releases/latest/download/PasswordLayout.exe"><img src="docs/download-en.svg" alt="Download EXE for Windows x64" width="106"></a>
+  <a href="https://github.com/uno-panini/PasswordLayout/releases/tag/v1.0.0"><img src="docs/version.svg" alt="v1.0.0" width="56"></a>
+  <a href="LICENSE"><img src="docs/license.svg" alt="MIT" width="43"></a>
+  <a href="README.md"><img src="docs/ru.svg" alt="Русский" width="70"></a>
 </p>
 
 <p align="center">
@@ -25,7 +25,7 @@
 
 ## Quick start
 
-1. Download [**PasswordLayout.exe**](https://github.com/uno-panini/PasswordLayout/releases/latest/download/PasswordLayout.exe) (19 KiB). Save it somewhere permanent, such as `%LOCALAPPDATA%\Programs\PasswordLayout`.
+1. Save [**PasswordLayout.exe**](https://github.com/uno-panini/PasswordLayout/releases/latest/download/PasswordLayout.exe) (19 KiB) in a permanent folder.
 2. Run the file. Look for **EN** in the notification area near the clock. It may be under hidden icons.
 3. To start at sign-in, right-click **EN** and select **Запускать при входе в Windows**.
 
