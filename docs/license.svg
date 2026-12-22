@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="32" viewBox="0 0 48 32" role="img">
+<title>MIT</title>
+<defs><linearGradient id="top" x1="0" y1="0" x2="0" y2="1"><stop offset="0.00" stop-color="#fdfdfa"/><stop offset="1.00" stop-color="#f3f4f4"/></linearGradient>
+</defs><rect x="0.5" y="2" width="47" height="29" rx="8" fill="#a7b3bf" /><rect x="0.5" y="0.5" width="47" height="28" rx="8" fill="url(#top)" stroke="#c3cbd3"/><path fill="#263747" d="M13.04 19.5V9.42H14.52L18.04 16.65L21.56 9.42H23.04V19.5H21.5V12.95L18.37 19.5H17.71L14.58 12.95V19.5ZM24.92 19.5V9.42H26.56V19.5ZM30.88 19.5V10.96H27.6V9.42H35.8V10.96H32.52V19.5Z"/>
+</svg>
